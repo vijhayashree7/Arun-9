@@ -1,0 +1,593 @@
+.env.example
+.gitignore
+Caddyfile
+FILE_INVENTORY.txt
+README.md
+assets/fonts/Carlito-Bold.ttf
+assets/fonts/Carlito-BoldItalic.ttf
+assets/fonts/Carlito-Italic.ttf
+assets/fonts/Carlito-Regular.ttf
+bun.lock
+components.json
+db/approved-pdfs/NUM-TEST-PMPT_portrait_2026-11-21T09-02-01-265.pdf
+db/backups/custom-pre-employee-cleanup-20261214.db
+db/backups/custom-pre-employee-cleanup-20261215.db
+db/backups/custom.db.2026-10-27T06-25-15-122Z.bak
+db/backups/custom.db.2026-10-27T06-25-15-122Z.bak.sha256
+db/backups/custom.db.2026-10-27T07-00-59-767Z.bak
+db/backups/custom.db.2026-10-27T07-00-59-767Z.bak.sha256
+db/backups/latest.bak
+db/custom.db
+db/custom.db.before_reportType.bak
+docs/restore-procedure.md
+eslint.config.mjs
+examples/websocket/frontend.tsx
+examples/websocket/server.ts
+mini-services/.gitkeep
+mini-services/pglite-bridge/index.ts
+next-env.d.ts
+next.config.ts
+package-lock.json
+package.json
+postcss.config.mjs
+prisma/migrations/0001_initial_schema.sql
+prisma/migrations/0002_immutable_approved_revisions.sql
+prisma/migrations/0003_report_number_counters.sql
+prisma/migrations/0004_report_address_and_vessel_rows.sql
+prisma/migrations/0005_provider_management.sql
+prisma/migrations/0006_pipeline_provider.sql
+prisma/migrations/0007_tank_rla_data.sql
+prisma/schema.prisma
+prisma/schema.prisma.sqlite.bak
+public/aruntech-logo.png
+public/ect/instrument-olympus-ms5800.png
+public/ect/reference-diagram.png
+public/favicon.ico
+public/images/cert-tq.png
+public/images/cert-tuv.png
+public/images/report-card-bg.jpg
+public/images/report-categories/bores.jpg
+public/images/report-categories/ect.jpg
+public/images/report-categories/hardness.jpg
+public/images/report-categories/metro.jpg
+public/images/report-categories/piping.jpg
+public/images/report-categories/rfet.jpg
+public/images/report-categories/rle.jpg
+public/images/report-categories/tank.jpg
+public/images/report-categories/tankrla.jpg
+public/images/report-categories/utgov.jpg
+public/images/report-categories/vbt.jpg
+public/images/report-categories/vessel.jpg
+public/images/subtopic-bg.png
+public/images/vessel-selection/horizontal-vessel.png
+public/images/vessel-selection/vertical-vessel.png
+public/pdf.worker.min.mjs
+public/rfet/instrument-olympus-ms5800.png
+public/rfet/reference-diagram.png
+public/robots.txt
+scripts/create-test-tank-rla.ts
+scripts/export-clean-staged-db.ts
+scripts/export-complete-zip.py
+scripts/export-db-report.mjs
+scripts/export-full-app-v2.sh
+scripts/export-full-app.sh
+scripts/migrate-hosescope-to-borescope.js
+scripts/rfet-e2e-report-id.txt
+scripts/rfet-e2e-report.pdf
+scripts/rfet-ect-img-e2e-ids.txt
+scripts/rla-e2e-ids.txt
+scripts/scrub-db-for-export.ts
+scripts/seed-b3619m.ts
+scripts/tank_create_test.py
+scripts/test-autocalc.js
+scripts/test-db.js
+scripts/test-instrument-images.sh
+scripts/test-recent-reports.mjs
+scripts/test-rfet-certificates.sh
+scripts/test-rfet-ect-images.sh
+scripts/test-rla-e2e.sh
+scripts/test-rla-nozzle-calc.ts
+scripts/test-tank-rla-sections.sh
+scripts/test-tank-rla-shell-pdf.ts
+scripts/test-toc.mjs
+scripts/test-word-toc.mjs
+scripts/verify-autocalc-e2e.sh
+scripts/verify-changes.sh
+scripts/verify-employee-pdf.sh
+scripts/verify-export-zip.mjs
+scripts/verify-login.sh
+scripts/verify-tank-rla.ts
+scripts/verify-ut-thickness-matrix.ts
+src/app/api/admin-summary/route.ts
+src/app/api/audit-logs/route.ts
+src/app/api/auth/google/callback/route.ts
+src/app/api/auth/google/route.ts
+src/app/api/auth/route.ts
+src/app/api/auth/set-password/route.ts
+src/app/api/borescope/[id]/actions/route.ts
+src/app/api/borescope/[id]/pdf/route.ts
+src/app/api/borescope/[id]/photos/[photoId]/route.ts
+src/app/api/borescope/[id]/photos/route.ts
+src/app/api/borescope/[id]/route.ts
+src/app/api/borescope/[id]/word/route.ts
+src/app/api/borescope/route.ts
+src/app/api/client-logo/[slug]/route.ts
+src/app/api/clients/[id]/logo/raw/route.ts
+src/app/api/clients/[id]/logo/route.ts
+src/app/api/clients/[id]/plants/route.ts
+src/app/api/clients/[id]/route.ts
+src/app/api/clients/route.ts
+src/app/api/component-types/[id]/route.ts
+src/app/api/component-types/route.ts
+src/app/api/dashboard/route.ts
+src/app/api/drawings/[id]/download/route.ts
+src/app/api/drawings/[id]/preview/route.ts
+src/app/api/drawings/[id]/revisions/[rid]/download/route.ts
+src/app/api/drawings/[id]/route.ts
+src/app/api/drawings/route.ts
+src/app/api/ect/[id]/actions/route.ts
+src/app/api/ect/[id]/pdf/route.ts
+src/app/api/ect/[id]/photos/[photoId]/route.ts
+src/app/api/ect/[id]/photos/route.ts
+src/app/api/ect/[id]/route.ts
+src/app/api/ect/[id]/word/route.ts
+src/app/api/ect/route.ts
+src/app/api/employee-summary/route.ts
+src/app/api/equipment/[id]/inspections/route.ts
+src/app/api/equipment/[id]/route.ts
+src/app/api/equipment/catalog/route.ts
+src/app/api/equipment/route.ts
+src/app/api/hardness/[id]/actions/route.ts
+src/app/api/hardness/[id]/pdf/route.ts
+src/app/api/hardness/[id]/photos/[photoId]/route.ts
+src/app/api/hardness/[id]/photos/route.ts
+src/app/api/hardness/[id]/route.ts
+src/app/api/hardness/[id]/word/route.ts
+src/app/api/hardness/route.ts
+src/app/api/hosescope/[id]/actions/route.ts
+src/app/api/hosescope/[id]/pdf/route.ts
+src/app/api/hosescope/[id]/photos/[photoId]/route.ts
+src/app/api/hosescope/[id]/photos/route.ts
+src/app/api/hosescope/[id]/route.ts
+src/app/api/hosescope/route.ts
+src/app/api/import-export/commit/route.ts
+src/app/api/import-export/export/route.ts
+src/app/api/import-export/preview/route.ts
+src/app/api/import-export/template/route.ts
+src/app/api/inspections/route.ts
+src/app/api/metro-inspections/[id]/actions/route.ts
+src/app/api/metro-inspections/[id]/pdf/route.ts
+src/app/api/metro-inspections/[id]/photos/[photoId]/raw/route.ts
+src/app/api/metro-inspections/[id]/photos/[photoId]/route.ts
+src/app/api/metro-inspections/[id]/photos/route.ts
+src/app/api/metro-inspections/[id]/route.ts
+src/app/api/metro-inspections/route.ts
+src/app/api/pipe-standards/[id]/route.ts
+src/app/api/pipe-standards/route.ts
+src/app/api/pipeline-inspections/[id]/approve/route.ts
+src/app/api/pipeline-inspections/[id]/certificates/[certId]/raw/route.ts
+src/app/api/pipeline-inspections/[id]/certificates/[certId]/route.ts
+src/app/api/pipeline-inspections/[id]/certificates/route.ts
+src/app/api/pipeline-inspections/[id]/dpt-observations/[oid]/route.ts
+src/app/api/pipeline-inspections/[id]/dpt-observations/route.ts
+src/app/api/pipeline-inspections/[id]/drawings/route.ts
+src/app/api/pipeline-inspections/[id]/measurements/[mid]/route.ts
+src/app/api/pipeline-inspections/[id]/measurements/route.ts
+src/app/api/pipeline-inspections/[id]/override/route.ts
+src/app/api/pipeline-inspections/[id]/pdf/route.ts
+src/app/api/pipeline-inspections/[id]/photos/[photoId]/raw/route.ts
+src/app/api/pipeline-inspections/[id]/photos/[photoId]/route.ts
+src/app/api/pipeline-inspections/[id]/photos/route.ts
+src/app/api/pipeline-inspections/[id]/primary-photo/route.ts
+src/app/api/pipeline-inspections/[id]/return/route.ts
+src/app/api/pipeline-inspections/[id]/revise/route.ts
+src/app/api/pipeline-inspections/[id]/revisions/[rid]/pdf/route.ts
+src/app/api/pipeline-inspections/[id]/route.ts
+src/app/api/pipeline-inspections/[id]/submit/route.ts
+src/app/api/pipeline-inspections/[id]/tank-rla-image/route.ts
+src/app/api/pipeline-inspections/[id]/thickness-tables/[tableId]/route.ts
+src/app/api/pipeline-inspections/[id]/vessel-thickness/[rowId]/route.ts
+src/app/api/pipeline-inspections/[id]/vessel-thickness/route.ts
+src/app/api/pipeline-inspections/[id]/visual-observations/[oid]/route.ts
+src/app/api/pipeline-inspections/[id]/visual-observations/route.ts
+src/app/api/pipeline-inspections/[id]/word/route.ts
+src/app/api/pipeline-inspections/route.ts
+src/app/api/plants/[id]/route.ts
+src/app/api/plants/route.ts
+src/app/api/providers/[id]/logo/route.ts
+src/app/api/providers/[id]/route.ts
+src/app/api/providers/route.ts
+src/app/api/report-suggestions/route.ts
+src/app/api/rfet/[id]/actions/route.ts
+src/app/api/rfet/[id]/pdf/route.ts
+src/app/api/rfet/[id]/photos/[photoId]/route.ts
+src/app/api/rfet/[id]/photos/route.ts
+src/app/api/rfet/[id]/route.ts
+src/app/api/rfet/[id]/word/route.ts
+src/app/api/rfet/route.ts
+src/app/api/rla/[id]/actions/route.ts
+src/app/api/rla/[id]/pdf/route.ts
+src/app/api/rla/[id]/route.ts
+src/app/api/rla/[id]/upload/route.ts
+src/app/api/rla/[id]/word/route.ts
+src/app/api/rla/logos/[file]/route.ts
+src/app/api/rla/route.ts
+src/app/api/route.ts
+src/app/api/settings/service-logo/route.ts
+src/app/api/tank-rla/[id]/actions/route.ts
+src/app/api/tank-rla/[id]/pdf/route.ts
+src/app/api/tank-rla/[id]/route.ts
+src/app/api/tank-rla/[id]/upload/route.ts
+src/app/api/tank-rla/route.ts
+src/app/api/users/[id]/route.ts
+src/app/api/users/route.ts
+src/app/api/ut-gov/[id]/actions/route.ts
+src/app/api/ut-gov/[id]/pdf/route.ts
+src/app/api/ut-gov/[id]/photos/[photoId]/route.ts
+src/app/api/ut-gov/[id]/photos/route.ts
+src/app/api/ut-gov/[id]/route.ts
+src/app/api/ut-gov/[id]/word/route.ts
+src/app/api/ut-gov/route.ts
+src/app/api/vbt/[id]/actions/route.ts
+src/app/api/vbt/[id]/pdf/route.ts
+src/app/api/vbt/[id]/photos/[photoId]/route.ts
+src/app/api/vbt/[id]/photos/route.ts
+src/app/api/vbt/[id]/route.ts
+src/app/api/vbt/[id]/word/route.ts
+src/app/api/vbt/route.ts
+src/app/globals.css
+src/app/layout.tsx
+src/app/page.tsx
+src/assets/report-footer-band.png
+src/assets/report-footer.png
+src/assets/ut-gov/thinkgas-logo.png
+src/assets/ut-gov/tuvindia-logo.png
+src/assets/ut-gov/tuvnord-footer.png
+src/components/auth-image.tsx
+src/components/autosave-status.tsx
+src/components/layout/sidebar.tsx
+src/components/login-screen.tsx
+src/components/rich-text.tsx
+src/components/step-indicator.tsx
+src/components/ui/accordion.tsx
+src/components/ui/alert-dialog.tsx
+src/components/ui/alert.tsx
+src/components/ui/aspect-ratio.tsx
+src/components/ui/avatar.tsx
+src/components/ui/badge.tsx
+src/components/ui/breadcrumb.tsx
+src/components/ui/button.tsx
+src/components/ui/calendar.tsx
+src/components/ui/card.tsx
+src/components/ui/carousel.tsx
+src/components/ui/chart.tsx
+src/components/ui/checkbox.tsx
+src/components/ui/collapsible.tsx
+src/components/ui/command.tsx
+src/components/ui/context-menu.tsx
+src/components/ui/dialog.tsx
+src/components/ui/download-pdf-button.tsx
+src/components/ui/drawer.tsx
+src/components/ui/dropdown-menu.tsx
+src/components/ui/form.tsx
+src/components/ui/hover-card.tsx
+src/components/ui/input-otp.tsx
+src/components/ui/input.tsx
+src/components/ui/label.tsx
+src/components/ui/menubar.tsx
+src/components/ui/navigation-menu.tsx
+src/components/ui/pagination.tsx
+src/components/ui/popover.tsx
+src/components/ui/progress.tsx
+src/components/ui/radio-group.tsx
+src/components/ui/report-detail-header.tsx
+src/components/ui/resizable.tsx
+src/components/ui/scroll-area.tsx
+src/components/ui/select.tsx
+src/components/ui/separator.tsx
+src/components/ui/sheet.tsx
+src/components/ui/sidebar.tsx
+src/components/ui/skeleton.tsx
+src/components/ui/slider.tsx
+src/components/ui/sonner.tsx
+src/components/ui/suggest-input.tsx
+src/components/ui/switch.tsx
+src/components/ui/table.tsx
+src/components/ui/tabs.tsx
+src/components/ui/textarea.tsx
+src/components/ui/toast.tsx
+src/components/ui/toaster.tsx
+src/components/ui/toggle-group.tsx
+src/components/ui/toggle.tsx
+src/components/ui/tooltip.tsx
+src/components/views/admin-dashboard-view.tsx
+src/components/views/audit-log-view.tsx
+src/components/views/borescope-report-detail-view.tsx
+src/components/views/borescope-report-form-view.tsx
+src/components/views/clients-view.tsx
+src/components/views/companies-view.tsx
+src/components/views/company-reports-section.tsx
+src/components/views/dashboard-view.tsx
+src/components/views/drawings-view.tsx
+src/components/views/ect-report-detail-view.tsx
+src/components/views/ect-report-form-view.tsx
+src/components/views/employee-dashboard-view.tsx
+src/components/views/employees-view.tsx
+src/components/views/equipment-detail-view.tsx
+src/components/views/equipment-form-view.tsx
+src/components/views/equipment-list-view.tsx
+src/components/views/hardness-report-detail-view.tsx
+src/components/views/hardness-report-form-view.tsx
+src/components/views/hosescope-report-detail-view.tsx
+src/components/views/hosescope-report-form-view.tsx
+src/components/views/import-view.tsx
+src/components/views/inspections-view.tsx
+src/components/views/metro-report-detail-view.tsx
+src/components/views/metro-report-form-ui.tsx
+src/components/views/metro-report-form-view.tsx
+src/components/views/pdf-page-preview.tsx
+src/components/views/pipe-standards-view.tsx
+src/components/views/pipeline-report-detail-view.tsx
+src/components/views/pipeline-report-form-view.tsx
+src/components/views/pipeline-report-type-selector-view.tsx
+src/components/views/pipeline-reports-list-view.tsx
+src/components/views/report-history-view.tsx
+src/components/views/rfet-report-detail-view.tsx
+src/components/views/rfet-report-form-view.tsx
+src/components/views/rla-nozzle-editor.tsx
+src/components/views/rla-report-detail-view.tsx
+src/components/views/rla-report-form-view.tsx
+src/components/views/tank-rla-report-detail-view.tsx
+src/components/views/ut-gov-report-detail-view.tsx
+src/components/views/ut-gov-report-form-view.tsx
+src/components/views/vbt-report-detail-view.tsx
+src/components/views/vbt-report-form-view.tsx
+src/hooks/use-autosave.ts
+src/hooks/use-mobile.ts
+src/hooks/use-toast.ts
+src/instrumentation.ts
+src/lib/api-client.ts
+src/lib/audit.ts
+src/lib/auth.ts
+src/lib/borescope-form.ts
+src/lib/borescope-layout.ts
+src/lib/client-logo-mapping.ts
+src/lib/date-format.ts
+src/lib/db.ts
+src/lib/domain/equipment-catalog.ts
+src/lib/domain/pipe-standards.ts
+src/lib/domain/report-suggestion-fields.ts
+src/lib/dpt-units.ts
+src/lib/ect-form.ts
+src/lib/google-oauth.ts
+src/lib/hardness-form.ts
+src/lib/hardness-layout.ts
+src/lib/hosescope-form.ts
+src/lib/measurement-utils.ts
+src/lib/metro-form.ts
+src/lib/metro-photo-storage.ts
+src/lib/metro-result-columns.ts
+src/lib/password.ts
+src/lib/pdf/borescope-report.ts
+src/lib/pdf/ect-report.ts
+src/lib/pdf/gen-worker.ts
+src/lib/pdf/hardness-report.ts
+src/lib/pdf/hosescope-report.ts
+src/lib/pdf/metro-report.ts
+src/lib/pdf/pipeline-report.ts
+src/lib/pdf/rfet-report.ts
+src/lib/pdf/rla-report.ts
+src/lib/pdf/tank-rla-report.ts
+src/lib/pdf/ut-gov-report.ts
+src/lib/pdf/vbt-report.ts
+src/lib/portable-fs.ts
+src/lib/provider-logos.ts
+src/lib/report-actions.ts
+src/lib/report-brand.ts
+src/lib/report-categories.ts
+src/lib/report-frontpage.ts
+src/lib/report-summary.ts
+src/lib/reviewed-by.ts
+src/lib/rfet-form.ts
+src/lib/rla-calculations.ts
+src/lib/rla-dish-calc.ts
+src/lib/rla-form.ts
+src/lib/rla-logos.ts
+src/lib/rla-nozzle-calc.ts
+src/lib/rla-shell-calc.ts
+src/lib/storage-paths.ts
+src/lib/store.ts
+src/lib/tank-rla-calculations.ts
+src/lib/tank-rla-data.ts
+src/lib/tank-rla-form.ts
+src/lib/thickness-tables.ts
+src/lib/ut-gov-form.ts
+src/lib/utils.ts
+src/lib/vbt-form.ts
+src/lib/vessel-ut-reference.ts
+src/lib/vutm-rows.ts
+src/lib/word/borescope-report.ts
+src/lib/word/docx-kit.ts
+src/lib/word/ect-report.ts
+src/lib/word/hardness-report.ts
+src/lib/word/pipeline-report.ts
+src/lib/word/rfet-report.ts
+src/lib/word/rla-report.ts
+src/lib/word/ut-gov-report.ts
+src/lib/word/vbt-report.ts
+src/lib/workspace-root.ts
+storage/certificates/76-EQUIPMENT-1797579718027.jpg
+storage/certificates/76-PERSONNEL-1797579722458.jpeg
+storage/certificates/76-PERSONNEL-1797579731397.pdf
+storage/certificates/ATL_UTG_IAL_2026_063-EQUIPMENT-1797592356332.jpeg
+storage/certificates/ATL_UTG_IAL_2026_063-PERSONNEL-1797592371998.jpeg
+storage/certificates/TV-VESSEL-1795524063-PERSONNEL-1795524151776.png
+storage/drawings/76-DWG-1ded6f3e.png
+storage/drawings/76-DWG-345b69bb.png
+storage/drawings/ATL_UTG_IAL_2026_063-DWG-1f9f596d.jpeg
+storage/drawings/ATL_UTG_IAL_2026_063-DWG-53d703d8.jpeg
+storage/drawings/ATL_UTG_IAL_2026_063-DWG-bfdf481a.jpg
+storage/drawings/ATL_UTG_IAL_2026_064-DWG-cd287dd6.jpeg
+storage/drawings/ATL_UTG_IAL_2026_064-DWG-e3f334a3.jpeg
+storage/drawings/VUTM-TEST-E39A-DWG-67e9393f.png
+storage/logos/client_cmvw1leod003vq29lm7owu5na.jpeg
+storage/logos/client_cmvw1leok0044q29lkea4torn.jpeg
+storage/logos/client_cmvw1leol0047q29l8qn6503r.jpeg
+storage/logos/client_cmwzzcmxz007osdwwcp8c8xdi.png
+storage/logos/clients/Aarti Industries Ltd.png
+storage/logos/clients/Abdullah I. Altamimi industrial services Co.jpeg
+storage/logos/clients/Advanced Inspection Services.png
+storage/logos/clients/Arun Tech.jpg
+storage/logos/clients/Atul Ltd.png
+storage/logos/clients/Bharat Petroleum Corporation Ltd.png
+storage/logos/clients/Blue Star Limited.png
+storage/logos/clients/Chemplast Sanmar Limited.png
+storage/logos/clients/Chennai Petroleum Corporation Limited.png
+storage/logos/clients/Chidambaram Shipcare Private Limited.jpg
+storage/logos/clients/Citadel Engineering Company.png
+storage/logos/clients/Coromandel International Limited.jpeg
+storage/logos/clients/Coromandel International Limited.png
+storage/logos/clients/Dow Chemicals International Limited.webp
+storage/logos/clients/Global Analytical Services.jpeg
+storage/logos/clients/Grasim Industries Limited.png
+storage/logos/clients/Green Flame Pvt Ltd.jpeg
+storage/logos/clients/Hindustan Oil Exploration Company Limited.png
+storage/logos/clients/Hindustan Zinc Ltd.webp
+storage/logos/clients/IEQS.jpeg
+storage/logos/clients/ITD Cementation India Limited.png
+storage/logos/clients/Indczech Engineering Pvt.Ltd.jpeg
+storage/logos/clients/Indian Additives Limited.jpeg
+storage/logos/clients/Indian Oil Corporation Limited.png
+storage/logos/clients/JK Tyre & Industries Ltd.png
+storage/logos/clients/Jordan India Fertilizer Company L.L.C.jpeg
+storage/logos/clients/K.C. Surendran.jpeg
+storage/logos/clients/KIRAN GLOBAL CHEMS LTD.jpeg
+storage/logos/clients/Kamachi Industries Limited.jpeg
+storage/logos/clients/Kothari Petrochemicals Limited.png
+storage/logos/clients/L&T GeoStructure Private Limited.png
+storage/logos/clients/Larsen & Toubro constructions.png
+storage/logos/clients/Laxmi Organic Industries Ltd.jpg
+storage/logos/clients/Madras Fertilizers Limited.avif
+storage/logos/clients/Malladi Drugs & Pharmaceuticals Ltd.avif
+storage/logos/clients/Mogli Labs India Pvt Ltd.png
+storage/logos/clients/PCBL.png
+storage/logos/clients/Pidilite Industries Limited.webp
+storage/logos/clients/Prou India Engineering Pvt Ltd.jpeg
+storage/logos/clients/Raftaar Terminals Pvt Ltd.png
+storage/logos/clients/Raftaar Terminals Pvt. Ltd.jpeg
+storage/logos/clients/Raj Petro Specialities Private Limited.png
+storage/logos/clients/Sunfix chemicals.jpeg
+storage/logos/clients/Supreme Petrochem Ltd.png
+storage/logos/clients/TQ Cert Services Private Limited.png
+storage/logos/clients/TUV India Pvt Ltd.jpeg
+storage/logos/clients/Tamilnadu Petroproducts Limited.png
+storage/logos/clients/Tata Chemicals Limited.png
+storage/logos/clients/Tata Projects Limited.png
+storage/logos/clients/Thirumalai Chemicals Ltd.png
+storage/logos/clients/Thirumalai Chemicals.png
+storage/logos/clients/URC Construction Pvt Ltd.svg
+storage/logos/clients/Ultramarine & Pigments Ltd.png
+storage/logos/clients/Ultramarine Specialty Chemicals Limited.png
+storage/logos/clients/V-Gazolution.jpeg
+storage/logos/clients/Vaaman Engineers India Limited.jpeg
+storage/logos/clients/Valspar (India) Coatings Corporation Private Limited.png
+storage/logos/clients/Vedanta Aluminium Metal Limited.png
+storage/logos/providers/provider_2026-12-18T08-09-54-462.png
+storage/logos/providers/provider_2026-12-18T08-10-10-847.png
+storage/logos/providers/provider_2026-12-18T08-10-25-613.png
+storage/logos/providers/provider_2026-12-18T08-10-45-877.png
+storage/logos/rla-client-tuv-india.png
+storage/logos/rla-company-tq-cert.png
+storage/logos/service-company.png
+storage/pdfs/vbt_VBT_004_1797324277490.pdf
+storage/photos/001_2026-12-18T11-15-29-688Z_vazvr0.jpeg
+storage/photos/001_2026-12-18T11-16-26-430Z_qkw5l2.jpeg
+storage/photos/001_2026-12-18T11-17-03-736Z_mb6f8u.jpeg
+storage/photos/001_2026-12-18T11-17-16-584Z_ly5tr2.jpeg
+storage/photos/001_2026-12-18T11-17-28-208Z_748dkw.jpeg
+storage/photos/001_2026-12-18T11-17-47-050Z_5yc7t5.jpeg
+storage/photos/001_2026-12-18T11-18-04-109Z_u5fnde.jpeg
+storage/photos/001_primary_2026-12-18T09-45-50-929Z_qxw7l9.jpeg
+storage/photos/001_primary_2026-12-18T09-49-32-641Z_nml63q.jpeg
+storage/photos/3_primary_2026-12-18T10-09-01-519Z_32golt.png
+storage/photos/76_primary_2026-12-18T07-24-49-581Z_771bjn.png
+storage/photos/76_primary_2026-12-18T10-19-24-947Z_3nanq3.png
+storage/photos/8_primary_2026-12-18T10-07-04-238Z_ghi3ys.png
+storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-003Z_muq3mh.jpeg
+storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-237Z_kkuam1.jpeg
+storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-542Z_dt9h1a.jpeg
+storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-724Z_tbyq99.jpeg
+storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-861Z_1ivudc.jpeg
+storage/photos/ATL_UTG_IAL_2026_063_primary_2026-12-18T10-20-51-510Z_p8te47.png
+storage/photos/ATL_UTG_IAL_2026_063_primary_2026-12-18T10-21-07-479Z_19ley6.jpeg
+storage/photos/ATL_UTG_IAL_2026_064_primary_2026-12-18T11-30-51-363Z_smv5uz.jpeg
+storage/photos/E2E-ECT-IMG-1797582060_REFERENCE_2026-12-18T08-21-09-433Z_xjeuep.png
+storage/photos/E2E-ECT-IMG-1797582103_REFERENCE_2026-12-18T08-21-48-293Z_5hhnfo.png
+storage/photos/E2E-RFET-IMG-1797582060_REFERENCE_2026-12-18T08-21-03-244Z_8lqj75.png
+storage/photos/E2E-RFET-IMG-1797582103_REFERENCE_2026-12-18T08-21-44-854Z_mhwydd.png
+storage/photos/ECT_001_CERT_ECT_INSTRUMENT_2026-12-18T11-10-51-090Z_zwrhit.png
+storage/photos/ECT_001_CERT_ECT_INSTRUMENT_2026-12-18T11-10-57-142Z_2ar99q.png
+storage/photos/ECT_001_PRIMARY_2026-12-18T11-09-15-269Z_w6iz8x.png
+storage/photos/ECT_001_SIGN_PREPARED_2026-12-18T11-15-48-228Z_7m6n5h.png
+storage/photos/MPT-VERIFY-PIPELINE_MPT-1795513986_2026-11-24T09-53-07-217Z_2q0ycb.png
+storage/photos/RLE-IMG-1797581352_2026-12-18T08-09-20-879Z_pl4qal.png
+storage/photos/RLE-IMG-1797581394_2026-12-18T08-10-00-670Z_vlqyon.png
+storage/photos/RLE-IMG-1797581425_2026-12-18T08-10-31-610Z_sju1ql.png
+storage/photos/RLE-IMG-1797581445_2026-12-18T08-10-51-335Z_6lczre.png
+storage/photos/VES_012_2026-12-16T10-43-29-321Z_ixn7br.jpg
+storage/photos/metro_002_2026-12-18T09-53-17-868Z_98fht6.png
+storage/photos/metro_002_2026-12-18T09-53-17-868Z_98fht6.png.thumb.jpg
+storage/photos/metro_002_2026-12-18T09-54-08-808Z_dvjtqy.jpg
+storage/photos/metro_002_2026-12-18T09-54-08-808Z_dvjtqy.jpg.thumb.jpg
+storage/photos/metro_002_2026-12-18T09-54-08-911Z_a2twq3.jpg
+storage/photos/metro_002_2026-12-18T09-54-08-911Z_a2twq3.jpg.thumb.jpg
+storage/photos/metro_002_2026-12-18T09-54-09-117Z_a27k4n.png
+storage/photos/metro_002_2026-12-18T09-54-09-117Z_a27k4n.png.thumb.jpg
+storage/photos/metro_002_2026-12-18T09-54-09-166Z_0fd89k.jpeg
+storage/photos/metro_002_2026-12-18T09-54-09-166Z_0fd89k.jpeg.thumb.jpg
+storage/photos/metro_002_2026-12-18T09-54-09-604Z_h79knb.png
+storage/photos/metro_002_2026-12-18T09-54-09-604Z_h79knb.png.thumb.jpg
+storage/tank-rla/23_main_2026-12-17T06-26-12-254.png
+storage/tank-rla/2534_drawing_2026-12-17T08-03-30-128.png
+storage/tank-rla/2534_main_2026-12-17T07-56-41-331.png
+storage/tank-rla/76_trla-signature_2026-12-18T07-30-17-599.jpg
+storage/tank-rla/76_trla-stamp_2026-12-18T07-30-14-457.jpg
+storage/tank-rla/TRLA_2026_QA-57E3_drawing_2026-12-16T06-43-00-716.jpg
+storage/tank-rla/TRLA_2026_QA-57E3_main_2026-12-16T06-43-00-683.jpg
+storage/tank-rla/TRLA_2026_QA-57E3_photo_2026-12-16T06-43-00-744.jpg
+storage/tank-rla/TRLA_2026_QA-57E3_photo_2026-12-16T06-43-00-767.jpg
+storage/tank-rla/TRLA_2026_QA-711B_drawing_2026-12-16T06-42-44-441.jpg
+storage/tank-rla/TRLA_2026_QA-711B_main_2026-12-16T06-42-44-375.jpg
+storage/tank-rla/TRLA_2026_QA-711B_photo_2026-12-16T06-42-44-469.jpg
+storage/tank-rla/TRLA_2026_QA-711B_photo_2026-12-16T06-42-44-494.jpg
+tailwind.config.ts
+tests/database-runtime-build.sh
+tests/python-runtime-build.sh
+tests/python-runtime-container.sh
+tsconfig.json
+upload/01 - ETP Project _09 May _2025.doc
+upload/025. ST -01_MPT Report_13 Mar 2026_compressed.xlsx
+upload/1128_UT Weld Scan Report.xlsx
+upload/124-C 702 Condenser_Borescope Inspection Report_Dec'2026.doc
+upload/Aarti Industries Ltd.png
+upload/Arun Tech.jpeg
+upload/Atul Ltd.svg
+upload/Bharat Petroleum Corporation Ltd.png
+upload/Blue Star Limited.png
+upload/Chemplast Sanmar Limited.png
+upload/Citadel Engineering Company.png
+upload/Coromandel International Limited.png
+upload/Coromandel.jpeg
+upload/Dow Chemicals International Limited.webp
+upload/Global Analytical Services.jpeg
+upload/Grasim Industries .jpeg
+upload/Grasim Industries Limited.png
+upload/Laxmi Organic Industries (final).jpeg
+upload/Laxmi Organic Industries Ltd.jpg
+upload/Madras Fertilizers Limited.jpeg
+upload/Raftaar Terminals Pvt. Ltd.jpeg
+upload/Tamilnadu Petroproducts ltd.jpeg
+upload/Tata Chemicals Limited.jpeg
+upload/Tata Projects Limited.jpeg
+upload/arun tech.png
+worklog.md
